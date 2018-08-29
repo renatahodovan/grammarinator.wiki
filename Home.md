@@ -95,12 +95,16 @@
 [2181](https://github.com/jerryscript-project/jerryscript/issues/2181)
 [2182](https://github.com/jerryscript-project/jerryscript/issues/2182)
 [2192](https://github.com/jerryscript-project/jerryscript/issues/2192)
+[2451](https://github.com/jerryscript-project/jerryscript/issues/2451)
+[2452](https://github.com/jerryscript-project/jerryscript/issues/2452)
+[2453](https://github.com/jerryscript-project/jerryscript/issues/2453)
 [2468](https://github.com/jerryscript-project/jerryscript/issues/2468)
 [2486](https://github.com/jerryscript-project/jerryscript/issues/2486)
 [2487](https://github.com/jerryscript-project/jerryscript/issues/2487)
 [2488](https://github.com/jerryscript-project/jerryscript/issues/2488)
 [2489](https://github.com/jerryscript-project/jerryscript/issues/2489)
 [2490](https://github.com/jerryscript-project/jerryscript/issues/2490)
+[2494](https://github.com/jerryscript-project/jerryscript/issues/2494)
 
 ### IoT.js
 
