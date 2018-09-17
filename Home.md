@@ -106,6 +106,7 @@
 [2490](https://github.com/jerryscript-project/jerryscript/issues/2490)
 [2494](https://github.com/jerryscript-project/jerryscript/issues/2494)
 [2506](https://github.com/jerryscript-project/jerryscript/issues/2506)
+[2528](https://github.com/jerryscript-project/jerryscript/issues/2528)
 
 ### IoT.js
 
