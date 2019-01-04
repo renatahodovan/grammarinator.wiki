@@ -143,4 +143,4 @@
 ### Escargot
 
 [31](https://github.com/pando-project/escargot/issues/31)
-[32](https://github.com/pando-project/escargot/issues/32)
+[33](https://github.com/pando-project/escargot/issues/33)
