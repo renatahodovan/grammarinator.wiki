@@ -109,6 +109,10 @@
 [2528](https://github.com/jerryscript-project/jerryscript/issues/2528)
 [2541](https://github.com/jerryscript-project/jerryscript/issues/2541)
 [2544](https://github.com/jerryscript-project/jerryscript/issues/2544)
+[2652](https://github.com/jerryscript-project/jerryscript/issues/2652)
+[2653](https://github.com/jerryscript-project/jerryscript/issues/2653)
+[2654](https://github.com/jerryscript-project/jerryscript/issues/2654)
+[2656](https://github.com/jerryscript-project/jerryscript/issues/2656)
 
 ### IoT.js
 
@@ -127,3 +131,16 @@
 [1485](https://github.com/Samsung/iotjs/issues/1485)
 [1507](https://github.com/Samsung/iotjs/issues/1507)
 [1557](https://github.com/Samsung/iotjs/issues/1557)
+
+### Duktape
+
+[2021](https://github.com/svaarala/duktape/issues/2021)
+[2022](https://github.com/svaarala/duktape/issues/2022)
+[2023](https://github.com/svaarala/duktape/issues/2023)
+[2024](https://github.com/svaarala/duktape/issues/2024)
+[2026](https://github.com/svaarala/duktape/issues/2026)
+
+### Escargot
+
+[31](https://github.com/pando-project/escargot/issues/31)
+[32](https://github.com/pando-project/escargot/issues/32)
