@@ -166,7 +166,6 @@
 [36](https://github.com/pando-project/escargot/issues/36)
 [130](https://github.com/pando-project/escargot/issues/130)
 [131](https://github.com/pando-project/escargot/issues/131)
-[135](https://github.com/pando-project/escargot/issues/135)
 
 ### ChakraCore
 
