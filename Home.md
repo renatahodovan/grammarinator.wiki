@@ -113,6 +113,18 @@
 [2653](https://github.com/jerryscript-project/jerryscript/issues/2653)
 [2654](https://github.com/jerryscript-project/jerryscript/issues/2654)
 [2656](https://github.com/jerryscript-project/jerryscript/issues/2656)
+[2693](https://github.com/jerryscript-project/jerryscript/issues/2693)
+[2698](https://github.com/jerryscript-project/jerryscript/issues/2698)
+[2700](https://github.com/jerryscript-project/jerryscript/issues/2700)
+[2719](https://github.com/jerryscript-project/jerryscript/issues/2719)
+[2724](https://github.com/jerryscript-project/jerryscript/issues/2724)
+[2768](https://github.com/jerryscript-project/jerryscript/issues/2768)
+[2769](https://github.com/jerryscript-project/jerryscript/issues/2769)
+[2770](https://github.com/jerryscript-project/jerryscript/issues/2770)
+[2774](https://github.com/jerryscript-project/jerryscript/issues/2774)
+[2775](https://github.com/jerryscript-project/jerryscript/issues/2775)
+[2783](https://github.com/jerryscript-project/jerryscript/issues/2783)
+
 
 ### IoT.js
 
@@ -142,5 +154,25 @@
 
 ### Escargot
 
+[25](https://github.com/pando-project/escargot/issues/25)
+[26](https://github.com/pando-project/escargot/issues/26)
+[27](https://github.com/pando-project/escargot/issues/27)
+[28](https://github.com/pando-project/escargot/issues/28)
+[29](https://github.com/pando-project/escargot/issues/29)
+[30](https://github.com/pando-project/escargot/issues/30)
 [31](https://github.com/pando-project/escargot/issues/31)
 [33](https://github.com/pando-project/escargot/issues/33)
+[35](https://github.com/pando-project/escargot/issues/35)
+[36](https://github.com/pando-project/escargot/issues/36)
+[130](https://github.com/pando-project/escargot/issues/130)
+[131](https://github.com/pando-project/escargot/issues/131)
+[135](https://github.com/pando-project/escargot/issues/135)
+
+### ChakraCore
+
+[5996](https://github.com/Microsoft/ChakraCore/issues/5996)
+[5997](https://github.com/Microsoft/ChakraCore/issues/5997)
+[5998](https://github.com/Microsoft/ChakraCore/issues/5998)
+[6006](https://github.com/Microsoft/ChakraCore/issues/6006)
+[6007](https://github.com/Microsoft/ChakraCore/issues/6007)
+[6010](https://github.com/Microsoft/ChakraCore/issues/6010)
