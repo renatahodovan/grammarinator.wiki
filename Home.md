@@ -151,6 +151,8 @@
 [2023](https://github.com/svaarala/duktape/issues/2023)
 [2024](https://github.com/svaarala/duktape/issues/2024)
 [2026](https://github.com/svaarala/duktape/issues/2026)
+[2035](https://github.com/svaarala/duktape/issues/2035)
+[2036](https://github.com/svaarala/duktape/issues/2036)
 
 ### Escargot
 
@@ -175,3 +177,4 @@
 [6006](https://github.com/Microsoft/ChakraCore/issues/6006)
 [6007](https://github.com/Microsoft/ChakraCore/issues/6007)
 [6010](https://github.com/Microsoft/ChakraCore/issues/6010)
+[6015](https://github.com/Microsoft/ChakraCore/issues/6015)
