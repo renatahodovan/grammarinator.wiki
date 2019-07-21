@@ -1,7 +1,7 @@
 # Grammarinator
 *ANTLRv4 grammar-based test generator*
 
-## Found Issues
+## Found Issues (Total: 196)
 
 ### JerryScript
 
@@ -124,7 +124,23 @@
 [2774](https://github.com/jerryscript-project/jerryscript/issues/2774)
 [2775](https://github.com/jerryscript-project/jerryscript/issues/2775)
 [2783](https://github.com/jerryscript-project/jerryscript/issues/2783)
-
+[2820](https://github.com/jerryscript-project/jerryscript/issues/2820)
+[2822](https://github.com/jerryscript-project/jerryscript/issues/2822)
+[2823](https://github.com/jerryscript-project/jerryscript/issues/2823)
+[2824](https://github.com/jerryscript-project/jerryscript/issues/2824)
+[2825](https://github.com/jerryscript-project/jerryscript/issues/2825)
+[2842](https://github.com/jerryscript-project/jerryscript/issues/2842)
+[2846](https://github.com/jerryscript-project/jerryscript/issues/2846)
+[2885](https://github.com/jerryscript-project/jerryscript/issues/2885)
+[2895](https://github.com/jerryscript-project/jerryscript/issues/2895)
+[2897](https://github.com/jerryscript-project/jerryscript/issues/2897)
+[2901](https://github.com/jerryscript-project/jerryscript/issues/2901)
+[2902](https://github.com/jerryscript-project/jerryscript/issues/2902)
+[2910](https://github.com/jerryscript-project/jerryscript/issues/2910)
+[2911](https://github.com/jerryscript-project/jerryscript/issues/2911)
+[2950](https://github.com/jerryscript-project/jerryscript/issues/2950)
+[2951](https://github.com/jerryscript-project/jerryscript/issues/2951)
+[2975](https://github.com/jerryscript-project/jerryscript/issues/2975)
 
 ### IoT.js
 
@@ -146,28 +162,45 @@
 
 ### Duktape
 
+[492](https://github.com/svaarala/duktape/issues/492)
+[1370](https://github.com/svaarala/duktape/issues/1370)
 [2021](https://github.com/svaarala/duktape/issues/2021)
 [2022](https://github.com/svaarala/duktape/issues/2022)
 [2023](https://github.com/svaarala/duktape/issues/2023)
 [2024](https://github.com/svaarala/duktape/issues/2024)
+[2025](https://github.com/svaarala/duktape/issues/2025)
 [2026](https://github.com/svaarala/duktape/issues/2026)
+[2027](https://github.com/svaarala/duktape/issues/2027)
+[2030](https://github.com/svaarala/duktape/issues/2030)
+[2031](https://github.com/svaarala/duktape/issues/2031)
+[2032](https://github.com/svaarala/duktape/issues/2032)
+[2033](https://github.com/svaarala/duktape/issues/2033)
 [2035](https://github.com/svaarala/duktape/issues/2035)
 [2036](https://github.com/svaarala/duktape/issues/2036)
+[2049](https://github.com/svaarala/duktape/issues/2049)
+[2061](https://github.com/svaarala/duktape/issues/2061)
 
 ### Escargot
 
-[25](https://github.com/pando-project/escargot/issues/25)
-[26](https://github.com/pando-project/escargot/issues/26)
-[27](https://github.com/pando-project/escargot/issues/27)
-[28](https://github.com/pando-project/escargot/issues/28)
-[29](https://github.com/pando-project/escargot/issues/29)
-[30](https://github.com/pando-project/escargot/issues/30)
-[31](https://github.com/pando-project/escargot/issues/31)
-[33](https://github.com/pando-project/escargot/issues/33)
-[35](https://github.com/pando-project/escargot/issues/35)
-[36](https://github.com/pando-project/escargot/issues/36)
-[130](https://github.com/pando-project/escargot/issues/130)
-[131](https://github.com/pando-project/escargot/issues/131)
+[25](https://github.com/Samsung/escargot/issues/25)
+[26](https://github.com/Samsung/escargot/issues/26)
+[27](https://github.com/Samsung/escargot/issues/27)
+[28](https://github.com/Samsung/escargot/issues/28)
+[29](https://github.com/Samsung/escargot/issues/29)
+[30](https://github.com/Samsung/escargot/issues/30)
+[31](https://github.com/Samsung/escargot/issues/31)
+[33](https://github.com/Samsung/escargot/issues/33)
+[35](https://github.com/Samsung/escargot/issues/35)
+[36](https://github.com/Samsung/escargot/issues/36)
+[130](https://github.com/Samsung/escargot/issues/130)
+[131](https://github.com/Samsung/escargot/issues/131)
+[132](https://github.com/Samsung/escargot/issues/132)
+[135](https://github.com/Samsung/escargot/issues/135)
+[223](https://github.com/Samsung/escargot/issues/223)
+[224](https://github.com/Samsung/escargot/issues/224)
+[225](https://github.com/Samsung/escargot/issues/225)
+[287](https://github.com/Samsung/escargot/issues/287)
+[288](https://github.com/Samsung/escargot/issues/288)
 
 ### ChakraCore
 
@@ -178,3 +211,5 @@
 [6007](https://github.com/Microsoft/ChakraCore/issues/6007)
 [6010](https://github.com/Microsoft/ChakraCore/issues/6010)
 [6015](https://github.com/Microsoft/ChakraCore/issues/6015)
+[6033](https://github.com/microsoft/ChakraCore/issues/6033)
+[6038](https://github.com/microsoft/ChakraCore/issues/6038)
