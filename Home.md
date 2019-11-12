@@ -1,7 +1,7 @@
 # Grammarinator
 *ANTLRv4 grammar-based test generator*
 
-## Found Issues (Total: 196)
+## Found Issues (Total: 242)
 
 ### JerryScript
 
@@ -141,6 +141,53 @@
 [2950](https://github.com/jerryscript-project/jerryscript/issues/2950)
 [2951](https://github.com/jerryscript-project/jerryscript/issues/2951)
 [2975](https://github.com/jerryscript-project/jerryscript/issues/2975)
+[2993](https://github.com/jerryscript-project/jerryscript/issues/2993)
+[3039](https://github.com/jerryscript-project/jerryscript/issues/3039)
+[3040](https://github.com/jerryscript-project/jerryscript/issues/3040)
+[3043](https://github.com/jerryscript-project/jerryscript/issues/3043)
+[3044](https://github.com/jerryscript-project/jerryscript/issues/3044)
+[3045](https://github.com/jerryscript-project/jerryscript/issues/3045)
+[3046](https://github.com/jerryscript-project/jerryscript/issues/3046)
+[3048](https://github.com/jerryscript-project/jerryscript/issues/3048)
+[3049](https://github.com/jerryscript-project/jerryscript/issues/3049)
+[3050](https://github.com/jerryscript-project/jerryscript/issues/3050)
+[3055](https://github.com/jerryscript-project/jerryscript/issues/3055)
+[3057](https://github.com/jerryscript-project/jerryscript/issues/3057)
+[3059](https://github.com/jerryscript-project/jerryscript/issues/3059)
+[3067](https://github.com/jerryscript-project/jerryscript/issues/3067)
+[3075](https://github.com/jerryscript-project/jerryscript/issues/3075)
+[3084](https://github.com/jerryscript-project/jerryscript/issues/3084)
+[3088](https://github.com/jerryscript-project/jerryscript/issues/3088)
+[3089](https://github.com/jerryscript-project/jerryscript/issues/3089)
+[3094](https://github.com/jerryscript-project/jerryscript/issues/3094)
+[3095](https://github.com/jerryscript-project/jerryscript/issues/3095)
+[3096](https://github.com/jerryscript-project/jerryscript/issues/3096)
+[3097](https://github.com/jerryscript-project/jerryscript/issues/3097)
+[3100](https://github.com/jerryscript-project/jerryscript/issues/3100)
+[3101](https://github.com/jerryscript-project/jerryscript/issues/3101)
+[3102](https://github.com/jerryscript-project/jerryscript/issues/3102)
+[3112](https://github.com/jerryscript-project/jerryscript/issues/3112)
+[3114](https://github.com/jerryscript-project/jerryscript/issues/3114)
+[3117](https://github.com/jerryscript-project/jerryscript/issues/3117)
+[3119](https://github.com/jerryscript-project/jerryscript/issues/3119)
+[3121](https://github.com/jerryscript-project/jerryscript/issues/3121)
+[3123](https://github.com/jerryscript-project/jerryscript/issues/3123)
+[3131](https://github.com/jerryscript-project/jerryscript/issues/3131)
+[3140](https://github.com/jerryscript-project/jerryscript/issues/3140)
+[3145](https://github.com/jerryscript-project/jerryscript/issues/3145)
+[3151](https://github.com/jerryscript-project/jerryscript/issues/3151)
+[3152](https://github.com/jerryscript-project/jerryscript/issues/3152)
+[3174](https://github.com/jerryscript-project/jerryscript/issues/3174)
+[3214](https://github.com/jerryscript-project/jerryscript/issues/3214)
+[3250](https://github.com/jerryscript-project/jerryscript/issues/3250)
+[3252](https://github.com/jerryscript-project/jerryscript/issues/3252)
+[3253](https://github.com/jerryscript-project/jerryscript/issues/3253)
+[3267](https://github.com/jerryscript-project/jerryscript/issues/3267)
+[3275](https://github.com/jerryscript-project/jerryscript/issues/3275)
+[3276](https://github.com/jerryscript-project/jerryscript/issues/3276)
+[3286](https://github.com/jerryscript-project/jerryscript/issues/3286)
+[3297](https://github.com/jerryscript-project/jerryscript/issues/3297)
+
 
 ### IoT.js
 
